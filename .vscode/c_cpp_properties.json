@@ -1,0 +1,35 @@
+{
+  "configurations": [
+    {
+      "name": "windows-gcc-x64",
+      "intelliSenseMode": "windows-gcc-x64",
+      "compilerArgs": [
+        ""
+      ],
+      "mergeConfigurations": false,
+      "recursiveIncludes": {},
+      "browse": {
+        "limitSymbolsToIncludedHeaders": true
+      },
+      "compilerPath": "C:/msys64/ucrt64/bin/gcc.exe",
+      "includePath": [
+        "${workspaceFolder}/**"
+      ],
+      "cStandard": "${default}",
+      "cppStandard": "${default}"
+    },
+    {
+      "name": "win32",
+      "includePath": [
+        "${workspaceFolder}/**"
+      ],
+      "defines": [
+        "_DEBUG",
+        "UNICODE",
+        "_UNICODE"
+      ],
+      "compilerPath": "C:\\msys64\\ucrt64\\bin\\g++.exe"
+    }
+  ],
+  "version": 4
+}
